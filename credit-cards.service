@@ -1,0 +1,18 @@
+[Unit]
+Description=Taiwan credit card comparison page (static, LAN :8070)
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+User=@USER@
+WorkingDirectory=@DIR@
+# 只提供 docs/，不會露出 .git
+ExecStart=/usr/bin/python3 -m http.server 8070 --directory @DIR@/docs
+Restart=always
+RestartSec=5
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=read-only
+
+[Install]
+WantedBy=multi-user.target
