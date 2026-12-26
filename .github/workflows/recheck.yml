@@ -1,0 +1,32 @@
+# 每週查核推到 claude/ 開頭的分支後：只改了允許的檔案、檢查也通過，才併入 main。
+name: 每週查核併入
+on:
+  push:
+    branches: ['claude/**']
+permissions:
+  contents: write
+concurrency: recheck
+jobs:
+  merge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+      BRANCH: ${{ github.ref_name }}
+      SHA: ${{ github.sha }}
+    steps:
+      - name: 檢查並併入
+        run: |
+          set -euo pipefail
+          git clone -q "https://x-access-token:${TOKEN}@github.com/${REPO}.git" repo
+          cd repo
+          git merge-base --is-ancestor origin/main "$SHA" || { echo "分支不是從最新的 main 開始"; exit 1; }
+          other=$(git diff --name-only origin/main "$SHA" | grep -vxE 'docs/index\.html|RECHECK-LOG\.md' || true)
+          [ -z "$other" ] || { echo "改到不允許的檔案：$other"; exit 1; }
+          git show "$SHA:docs/index.html" > /tmp/new.html
+          # 檢查程式用 main 上的版本，不用分支裡的
+          python3 tools/check.py /tmp/new.html docs/index.html
+          git merge --ff-only "$SHA"
+          git push origin main
+          git push origin --delete "$BRANCH"

@@ -12,16 +12,18 @@ else
     git log --oneline "$before..$after"
 fi
 
-# 靜態檔每次請求都重讀，只有服務設定變更才需要重開
-unit=/etc/systemd/system/credit-cards.service
-new=$(sed -e "s|@USER@|$(id -un)|g" -e "s|@DIR@|$PWD|g" credit-cards.service)
-if [ "$new" != "$(cat "$unit" 2>/dev/null)" ]; then
-    echo "安裝 credit-cards.service..."
+# 靜態檔每次請求都重讀，只有服務設定變更才需要重裝
+for f in credit-cards.service credit-cards-sync.service credit-cards-sync.timer; do
+    unit=/etc/systemd/system/$f
+    new=$(sed -e "s|@USER@|$(id -un)|g" -e "s|@DIR@|$PWD|g" "$f")
+    [ "$new" = "$(cat "$unit" 2>/dev/null)" ] && continue
+    echo "安裝 $f..."
     printf '%s\n' "$new" | sudo tee "$unit" >/dev/null
     sudo systemctl daemon-reload
-    sudo systemctl enable -q credit-cards
-    sudo systemctl restart credit-cards
-    sleep 2
-fi
-systemctl is-active credit-cards
+    case $f in
+        *-sync.service) ;;
+        *) sudo systemctl enable -q "$f"; sudo systemctl restart "$f"; sleep 2 ;;
+    esac
+done
+systemctl is-active credit-cards credit-cards-sync.timer
 curl -sf -o /dev/null -w "local http %{http_code}\n" http://127.0.0.1:8070/

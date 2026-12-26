@@ -1,0 +1,9 @@
+[Unit]
+Description=Hourly check for credit card page updates
+
+[Timer]
+OnCalendar=*-*-* *:20:00
+Persistent=true
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,12 @@
+[Unit]
+Description=Sync weekly credit card recheck from GitHub
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=@USER@
+WorkingDirectory=@DIR@
+ExecStart=@DIR@/tools/sync.sh
+NoNewPrivileges=true
+PrivateTmp=true
