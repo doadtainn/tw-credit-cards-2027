@@ -1,5 +1,26 @@
 # 查核紀錄
 
+## 2026-12-26（第二次排程查核，台北時間 23:46 起）
+這次多數銀行官網讀得到了（上一次全部打不開）。
+
+- 改了什麼：
+  - 台新國泰航空聯名鈦金卡：2027/1/1–12/31 里數回饋已公告。國內 30 元 1 哩；有設定台新帳戶扣繳時海外 25 元、官網購票 5 元 1 哩，沒設定一律 30 元。公告期改 2027/12/31，付款與開戶條件一併更新。https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg003/card002/
+  - 中信華航璀璨無限卡：註明 2027 基本回饋 20 元 1 哩已公告，海外加碼未公告（公告期不變）。https://www.ctbcbank.com/content/dam/twrbo/pdf/creditcard/116_C_CAL_FeedbackProgram.pdf
+  - 中信 uniopen 聯名卡、LINE Pay 卡：註明 2027 回饋計劃已公告但沒寫回饋率（公告期不變）。https://www.ctbcbank.com/content/dam/twrbo/pdf/creditcard/116_C_uniopen_FeedbackProgram.pdf 、 https://www.ctbcbank.com/content/dam/twrbo/pdf/creditcard/116_C_LINEPay_FeedbackProgram.pdf
+  - 中信中華電信聯名卡：用詞改為「2027 年 Hami Point 回饋還沒查到公告」。
+- 查過、網頁沒有 2027 新回饋：星展 PChome Prime、eco 永續卡；聯邦賴點卡；富邦 J 卡、momo 卡（用 WebFetch 讀官網）；玉山星宇航空卡；聯邦吉鶴卡與遠東快樂信用卡頁面有讀取（已是 2027 公告）。只用搜尋、沒找到：彰銀 My 購卡、My樂卡、一銀 iLEO 卡、聯邦綠卡。
+- 沒有查：其餘卡片的四週輪查（從下週開始）；玉山＋全支付。
+- 待確認：
+  - 中信中華電信聯名卡：2027 只找到「電信紅利點」版本 https://www.ctbcbank.com/content/dam/twrbo/pdf/creditcard/116__C_CHT_FeedbackProgram.pdf ；Hami Point 版本找到的仍是 2026/7/1–12/31。
+  - 中信 uniopen、LINE Pay 卡 2027 回饋率：未查到。
+  - 國泰長榮聯名卡 2027 回饋與機場接送門檻：官網回 403，未查到。
+  - 滙豐旅人輕旅卡年收入門檻：滙豐網站連不上，未查到。
+  - 聯邦吉鶴卡 2027 感應加碼 2.5% 與注意事項舊文字不一致：本週未解決。
+  - 遠東快樂信用卡年費：本週讀到的活動頁沒有寫。
+  - 蝦皮跨境交易（SHOPEEPAY）在星展傳說對決卡、聯邦 LINE Bank 卡算不算指定通路：本週沒查。
+- 打不開：滙豐（網路政策拒絕）、國泰世華 CUBE／長榮／蝦皮卡頁面（403）、彰銀 My 購卡頁（503／連線中斷）、永豐 DAWHO 卡片頁（連線錯誤）。
+- 下次注意：權益異動頁「12/31 以前先做這幾件事」在 1/1 之後全部過期，要移除或換成下一個期限。
+
 ## 2026-12-26（第一次排程查核，台北時間 23:31）
 - 改了什麼：網頁沒有改動。
 - **官方網站全部打不開**：WebFetch 連 www.ctbcbank.com、card.ubot.com.tw、activity.ubot.com.tw、www.fubon.com、www.dbs.com.tw、mylove.bankchb.com 都是 ENOTFOUND（雲端環境的網路允許清單沒有包含這些網域）。第一次失敗後沒有再試其他網站，本週只用搜尋。頁首資料日期維持 2026/12/26（初始版本的日期），本週沒有重新核對官網。
