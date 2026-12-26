@@ -1,5 +1,20 @@
 # 查核紀錄
 
+## 2026-12-26（補查：官網查不到的項目改查其他網站）
+- 改了什麼：
+  - 中信 LINE Pay 卡：補年費 1,800 元與免年費條件、年收入 20 萬元；註明全聯、便利商店和歐洲部分國家沒有回饋。https://navilodaily.com/cards/ctbc/line-pay/ 、Money101 產品頁、https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html
+  - 中信 uniopen 聯名卡：註明歐洲多數國家實體店沒有回饋。https://navilodaily.com/cards/ctbc/uniopen/
+  - 滙豐旅人輕旅卡：年收入門檻改為 70 萬元。https://navilodaily.com/cards/hsbc/travel-lite/ 、https://roo.cash/creditcard/info/hsbc-travellight
+  - 遠東快樂信用卡、台新國泰航空聯名鈦金卡：Money101 標示沒有收入門檻。
+  - 遠東樂家＋卡：補年費 2,000 元與免年費條件。https://www.cardu.com.tw/card/card_info.php?cc_pk=3631&cc_group_id=1429
+  - 國泰世華長榮聯名無限卡：2027 年機場接送已開放預約（國泰官網搜尋摘要）；2027 年起機場外圍停車要單筆滿 2 萬元。https://pokem.tw/cathaybk-evaaircard-intro/
+- 其他網站也沒有 2027 回饋率：中信 uniopen、LINE Pay、中華電信（Hami Point）、華航海外加碼，富邦 J 卡、momo 卡，聯邦賴點卡，星展 PChome Prime、eco 永續卡，彰銀 My 購卡、My樂卡，玉山星宇、國泰長榮，聯邦綠卡。
+- 待確認：
+  - 一銀 iLEO 卡：搜尋結果顯示官網已有 2027/1/1–6/30 的行動支付活動（https://card.firstbank.com.tw/sites/card/zh_TW/1565697445348 ），直接讀取回 403。只看到新戶加碼，電信費與 AI 訂閱的 2027 回饋率沒看到，網頁未改。
+  - 長榮航空官網的聯名卡活動頁，搜尋摘要標 2027/1/1–12/31，內文仍寫 2026，直接讀取回 403，網頁未改。
+  - 聯邦吉鶴卡、聯邦 LINE Bank 聯名卡、遠東樂家＋卡、遠東樂行卡：沒有網站寫出明確的年收入門檻。
+  - 蝦皮跨境交易在星展傳說對決卡、聯邦 LINE Bank 卡算不算指定通路：沒有網站寫明。
+
 ## 2026-12-26（第二次排程查核，台北時間 23:46 起）
 這次多數銀行官網讀得到了（上一次全部打不開）。
 
