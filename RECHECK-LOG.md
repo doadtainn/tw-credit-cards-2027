@@ -1,5 +1,26 @@
 # 查核紀錄
 
+## 2027-01-01
+- 改了什麼（資料日期改為 2027/1/1）：
+  - 中信 uniopen 聯名卡：2027/1/1–6/30。國外實體加碼 8%（500 點）改 3%（400 點），國外實體合計 6%，統一集團最高 8%。https://mkt.ctbcbank.com/long/creditcard/N2025052600033_01/index.html
+  - 聯邦賴點卡：2027/1/1–6/30。LINE Pay 加碼上限 600 點、偶數日上限 100 點、年費免費條件。https://activity.ubot.com.tw/2027LaiDianCard/index.htm
+  - 富邦 J 卡：基本到 2027/12/31、加碼到 3/31（公告期欄填 3/31）。https://www.fubon.com/banking/personal/credit_card/all_card/omiyage/omiyage.htm
+  - 富邦 momo 卡：到 2027/6/30，mo 幣上限延到 2027/7 帳單。https://www.fubon.com/banking/personal/credit_card/all_card/momo/momo.htm
+  - 玉山星宇航空聯名卡：哩程回饋公告到 2027/12/31，比例不變。https://www.esunbank.com/zh-tw/personal/credit-card/intro/co-branded-card/starlux-card
+  - 中信 LINE Pay 卡：公告期改 2027/12/31（國內外 1%、國外實體 2.8% 不變）。官網頁面回 503，依官網網域的搜尋摘要 https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/notice.html ，期間另有 https://cardli.app/guides/2027-h1-credit-card-cheatsheet.html
+  - 中信華航璀璨無限卡：加註生日月海外實體加碼到 2027/8/31（僅官網搜尋摘要，公告期與回饋率不變）。https://www.ctbcbank.com/content/dam/minisite/long/creditcard/CTBCCI/index.html
+  - 12/31 到期的待辦、首刷禮、街口與定期定額活動文字改為已到期；權益異動頁待辦改成 1–3 月的日期。
+- 查過沒變：永豐大戶、JCB、幣倍、Green 卡（官網，均到 2027/6/30，本週輪查這一組）；聯邦吉鶴卡（官網，到 6/30）。
+- 查過、沒找到可改網頁的新公告：中信中華電信聯名卡、彰銀 My 購卡、My樂卡、聯邦綠卡、一銀 iLEO 卡、國泰長榮聯名卡、星展 PChome Prime。
+- 待確認：
+  - 星展 eco 永續卡：官網回 403。搜尋摘要顯示 2027 年指定海外 5%（每期 600 點）似乎延續，eco 通路上限 300 或 500 點說法不一。網頁公告期未改。
+  - 中信華航卡生日月以外的海外加碼（10 元 1 哩）是否延續。
+  - 中信 LINE Pay 卡 2027 年歐洲排除地區；官網讀得到時再核對一次回饋率。
+  - 聯邦吉鶴卡國內加碼期間（整理網站寫到 3/31，官網本次只看到自扣加碼到 6/30）。
+  - 玉山＋全支付繳費加碼到 2027/1/3，之後的新活動。
+  - 上週的遠東快樂卡年費、蝦皮跨境交易、滙豐旅人輕旅卡門檻：本週沒查。
+- 打不開：ctbcbank.com 多個頁面與 PDF（503）、mylove.bankchb.com（503）、dbs.com.tw（403）；money.udn.com、cardu.com.tw、navilodaily.com 不在雲端環境網路允許清單（ENOTFOUND）。
+
 ## 2026-12-26（補查：官網查不到的項目改查其他網站）
 - 改了什麼：
   - 中信 LINE Pay 卡：補年費 1,800 元與免年費條件、年收入 20 萬元；註明全聯、便利商店和歐洲部分國家沒有回饋。https://navilodaily.com/cards/ctbc/line-pay/ 、Money101 產品頁、https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html
